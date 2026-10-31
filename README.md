@@ -1,101 +1,135 @@
 # Hi, I'm K. Mahender Reddy 👋
 
-## Data Analyst | Power BI Developer | AI Enthusiast
+### Aspiring Data Engineer | Data Analytics | AI-Augmented Data Pipelines
 
-I am a B.Tech CSE (AI & ML) student passionate about Data Analytics, Business Intelligence, Data Visualization, and Artificial Intelligence.
-
----
-
-## 🚀 About Me
-
-- 🎓 B.Tech CSE (AI & ML) Student at Malla Reddy University
-- 📊 Aspiring Data Analyst & Power BI Developer
-- 💡 Interested in Data Analytics, Business Intelligence, AI, and Dashboard Development
-- 🌱 Currently improving my skills in SQL, Power BI, Excel, Python, and AI
-- 🎯 Goal: Become a Data Analyst and build data-driven solutions
+B.Tech CSE (AI & ML) student passionate about building reliable data pipelines, solving data engineering problems, and transforming raw data into meaningful insights. Interested in developing end-to-end data solutions using Python, SQL, PySpark, and modern data technologies.
 
 ---
 
-## 🛠️ Skills
+## 👨‍💻 About Me
 
-### Analytics & BI
-- SQL
-- Power BI
-- Excel
-- DAX
-- Power Query
-- Data Modeling
-- Data Cleaning
-- ETL
-- Data Visualization
+- 🎓 B.Tech CSE (AI & ML) student at Malla Reddy University.
+- 💻 Interested in Data Engineering, Data Analytics, and AI-driven solutions.
+- 🔄 Working on end-to-end data pipelines involving data ingestion, cleaning, validation, transformation, and publishing.
+- 📊 Strong interest in SQL, Python, database management, and data quality.
+- 🤖 Exploring AI-assisted development for code generation, debugging, documentation, and data validation.
+- 🚀 Focused on building practical projects that solve real-world data problems.
 
-### Programming
+---
+
+## 🛠️ Technical Skills
+
+**Programming & Data Processing**
 - Python
+- PySpark
 - Pandas
 - NumPy
-- Matplotlib
+
+**Databases & SQL**
+- SQL
 - MySQL
+- Relational Database Concepts
+- Joins, CTEs, Subqueries
+- Aggregate & Window Functions
+- Query Optimization Fundamentals
+
+**Data Engineering**
+- ETL / ELT Concepts
+- Data Ingestion & Transformation
+- Data Cleaning & Validation
+- Data Quality Checks
+- Data Modeling
+- Batch Processing
+- Data Reconciliation
+- Pipeline Monitoring & Logging
+
+**Analytics & Visualization**
+- Power BI
+- Microsoft Excel
+- DAX
+- Power Query
+- Matplotlib
+
+**Development Tools**
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- AI Coding Assistants
 
 ---
 
-## 📂 Projects
+## 🚀 Featured Projects
 
-### 🏏 IPL Analysis Dashboard
-Power BI | SQL | Excel
+### 1. End-to-End Data Pipeline – PySpark
+**Technologies:** Python, PySpark, SQL, Pandas
 
-### 🍫 Chocolate Sales Dashboard
-Power BI | Excel
+- Built a data pipeline covering ingestion, validation, transformation, and publishing.
+- Implemented data quality checks to identify missing, duplicate, and invalid records.
+- Separated valid and rejected records for improved data reliability.
+- Explored baseline and optimized transformations to compare pipeline performance.
+- Focused on reproducibility, logging, testing, and reliable processing.
 
-### 💾 SQL Data Analytics Portfolio
-SQL
+### 2. Olist E-Commerce Data Analysis
+**Technologies:** Python, Pandas, NumPy, SQL
 
-### 📈 Excel Sales Analysis Dashboard
-Excel
+- Worked with multiple e-commerce datasets to clean and prepare data.
+- Performed data validation, missing-value handling, and data type conversions.
+- Combined datasets to analyze orders, customers, products, and sellers.
+- Explored business trends and generated analytical insights.
 
-### 🚀 OneStep – Find Your Path
+### 3. IPL Analysis Dashboard
+**Technologies:** Power BI, SQL, Excel
+
+- Developed interactive dashboards to analyze IPL team and player performance.
+- Created KPIs, visualizations, and filters to explore historical match data.
+- Presented performance trends through data-driven reporting.
+
+### 4. SQL Data Analytics Portfolio
+**Technologies:** SQL, MySQL
+
+- Practiced analytical queries using joins, CTEs, subqueries, and window functions.
+- Worked on data aggregation, filtering, and business-oriented problem solving.
+- Improved query-writing and data-analysis skills.
+
+### 5. OneStep – Student Opportunity Platform
+**Technologies:** Web Development, AI Concepts
+
+- Developed a platform concept to help students discover relevant career and learning opportunities.
+- Focused on organizing information and improving opportunity discovery.
 
 ---
 
 ## 🎓 Education
 
-**B.Tech CSE (AI & ML)**  
+**B.Tech – Computer Science and Engineering (AI & ML)**  
 Malla Reddy University  
 CGPA: 8.41
 
-**12th CBSE**  
-93%
+**Class XII – CBSE:** 93%
 
-**10th SSC**  
-98%
+**Class X – SSC:** 98%
+
+---
+
+## 🎯 Areas of Interest
+
+- Data Engineering & Pipeline Development
+- Python & PySpark
+- SQL & Database Systems
+- Data Quality & Data Validation
+- ETL / ELT Workflows
+- AI-Augmented Development
+- Business Intelligence & Analytics
 
 ---
 
 ## 🌐 Connect With Me
 
-🌍 Portfolio:  
-https://mahender-reddy-portfolio.base44.app
-
-💻 GitHub:  
-https://github.com/mahendar285
-
-📧 Email:  
-kmahendarredd2005@gmail.com
+- 🌍 **Portfolio:** https://mahender-reddy-portfolio.base44.app
+- 💻 **GitHub:** https://github.com/mahendar285
+- 📧 **Email:** kmahendarredd2005@gmail.com
 
 ---
 
-⭐ Thanks for visiting my profile!
-
-<!--
-**mahendar285/mahendar285** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ *I enjoy building practical solutions, learning new technologies, and turning complex data challenges into reliable solutions.*
